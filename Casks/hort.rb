@@ -1,6 +1,6 @@
 cask "hort" do
-  version "1.5.1"
-  sha256 "4052f0a0c4a48270063e59b1f008a5b528dae19e6e58ab79b4e19e68b898d00a"
+  version "1.6.0"
+  sha256 "0b252a0a3db40de723fe55d47779079bc9f53edb800dd15e17ac19627818ef8a"
 
   url "https://github.com/gefuege/hort/releases/download/v#{version}/hort_#{version}_darwin_universal.dmg"
   name "hort"
