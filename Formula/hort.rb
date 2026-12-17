@@ -5,21 +5,21 @@
 class Hort < Formula
   desc "Local, encrypted secret store with sync for humans and AI agents"
   homepage "https://github.com/gefuege/hort"
-  version "1.5.1"
+  version "1.6.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/gefuege/hort/releases/download/v1.5.1/hort_1.5.1_darwin_amd64.tar.gz"
-      sha256 "4a0420f6169f0c6b445ea5f9f29bc3ea0387eed77c15ef7ad610ecd7eccacf97"
+      url "https://github.com/gefuege/hort/releases/download/v1.6.0/hort_1.6.0_darwin_amd64.tar.gz"
+      sha256 "25fcec462af85ec51e3022e897a9f7b1b465429dfbfe02ef2e6de07446111e3e"
 
       define_method(:install) do
         bin.install "hort"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/gefuege/hort/releases/download/v1.5.1/hort_1.5.1_darwin_arm64.tar.gz"
-      sha256 "8b6606ccb34263541d96760e59010e89aa2083cd58fbf834498076f4eb2c09a6"
+      url "https://github.com/gefuege/hort/releases/download/v1.6.0/hort_1.6.0_darwin_arm64.tar.gz"
+      sha256 "9cbd09167df7bc2e81199f1687abc54d142c198ad30592e77f4a47ea39eaa6b6"
 
       define_method(:install) do
         bin.install "hort"
@@ -29,15 +29,15 @@ class Hort < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/gefuege/hort/releases/download/v1.5.1/hort_1.5.1_linux_amd64.tar.gz"
-      sha256 "5ffa441563559def0815a495df990d5960ef8d0b12fec8f196b1f493f8771f91"
+      url "https://github.com/gefuege/hort/releases/download/v1.6.0/hort_1.6.0_linux_amd64.tar.gz"
+      sha256 "6de46a589dcab2660920e07156b6f861922649eaece05a47a8a174812b948146"
       define_method(:install) do
         bin.install "hort"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/gefuege/hort/releases/download/v1.5.1/hort_1.5.1_linux_arm64.tar.gz"
-      sha256 "5868a3520fe47d5ecc404c60ed12b874bb5138d6d6899690aa6b8632168003d7"
+      url "https://github.com/gefuege/hort/releases/download/v1.6.0/hort_1.6.0_linux_arm64.tar.gz"
+      sha256 "7d9a46d233f5d6dd318755d4ff9b39c817c2d3a1cc12d7ede4a18264b86e398a"
       define_method(:install) do
         bin.install "hort"
       end
